@@ -6,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-anchor_vault_q4_25 = "2u5cG7PEVL5KdTRMWSjdwqtBVv1anE5Hvv4FGSPZVRUN"
+anchor_vault_q4_25 = "EfzmD9hNQD3xEwYbrioB8gjKY8Gxs8U19Dh99tijN43s"
 
 [registry]
 url = "https://api.apr.dev"

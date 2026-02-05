@@ -21,7 +21,7 @@ To run the integration tests against a Surfpool local validator:
 This launches a local Surfnet validator and deploys your program.
 
 2. In a new terminal window (in the same directory), run the Anchor tests against it:
-`anchor test --skip-local-validator`
+`anchor test --skip-local-validator --skip-deploy`
 This will execute the tests in `tests/anchor-vault-q4-25.ts`, covering initialize, deposit, withdraw, and close scenarios.
 
 For standard local testing without Surfpool, just run `anchor test`.# anchor-vault-starter-q4-25
